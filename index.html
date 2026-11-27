@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — CSS Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <nav class="navigation" aria-label="Головна навігація">
+                <ul class="menu">
+                    <li><a href="#home">Головна</a></li>
+                    <li class="has-dropdown">
+                        <a href="#sections">Розділи</a>
+                        <ul class="dropdown">
+                            <li><a href="#html">HTML</a></li>
+                            <li><a href="#css">CSS</a></li>
+                            <li><a href="#javascript">JavaScript</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#about">Про сайт</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main" id="home">
+            <h1>Основна частина</h1>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Правий сайдбар, ширина 20%</h2>
+        </aside>
+
+        <footer class="footer">
+            <p>Підвал, ширина 60px</p>
+        </footer>
+    </div>
+</body>
+</html>
